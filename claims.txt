@@ -13,3 +13,4 @@ Claim Amount: 75000
 Claim Status: Under Review
 
 claims verification:mandatory
+Claim Approval: Manager Authorization Required
